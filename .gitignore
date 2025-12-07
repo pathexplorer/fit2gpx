@@ -1,2 +1,7 @@
 __pycache__
 dist
+# Ignore IDE project files
+.idea/
+src/1.fit
+src/1.gpx
+poetry.lock
